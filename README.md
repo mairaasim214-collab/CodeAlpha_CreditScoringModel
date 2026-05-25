@@ -1,64 +1,86 @@
 # Credit Scoring Model using Machine Learning
 
 ## Project Overview
-
-This project focuses on building a Machine Learning based Credit Scoring Model to predict loan default risk using customer financial and demographic data.
+This project predicts whether a loan applicant is likely to default on a loan using Machine Learning classification algorithms.
 
 The project includes:
 - Data preprocessing
 - Missing value handling
-- Feature scaling
-- Handling imbalanced data using SMOTE
-- Logistic Regression model
-- Random Forest Classifier
-- Model evaluation and visualization
+- Exploratory Data Analysis (EDA)
+- Feature engineering
+- SMOTE for class imbalance handling
+- Model training and evaluation
+
+---
+
+## Dataset
+Dataset used: Loan Default Prediction Dataset
+
+Features include:
+- Income
+- Loan amount
+- Interest rate
+- Credit type
+- Property value
+- Debt-to-income ratio
+- Employment information
+
+Target Variable:
+- 0 → No Default
+- 1 → Default
 
 ---
 
 ## Technologies Used
-
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Imbalanced-learn
+- Imbalanced-learn (SMOTE)
+- Jupyter Notebook
 
 ---
 
-## Machine Learning Algorithms
-
-1. Logistic Regression
-2. Random Forest Classifier
+## Machine Learning Models Used
+- Logistic Regression
+- Random Forest Classifier
 
 ---
 
 ## Evaluation Metrics
-
+The following evaluation metrics were used:
 - Accuracy
 - Precision
 - Recall
 - F1-Score
 - ROC-AUC Score
 - Confusion Matrix
-- ROC Curve
 
 ---
 
-## Dataset
-
-Dataset used:
-Loan Default Prediction Dataset
+## Project Workflow
+1. Data Loading
+2. Data Cleaning
+3. Handling Missing Values
+4. Exploratory Data Analysis
+5. Feature Encoding
+6. Feature Scaling
+7. Handling Class Imbalance using SMOTE
+8. Model Training
+9. Model Evaluation
+10. Feature Importance Analysis
 
 ---
 
-## Project Structure
+## Files Included
+- `credit_scoring_model.ipynb` → Main notebook
+- `Loan_Default.csv` → Dataset
+- `requirements.txt` → Required libraries
+- `README.md` → Project documentation
 
-```bash
-CREDIT_SCORING_MODEL/
-│
-├── credit_scoring_model.ipynb
-├── Loan_Default.csv
-├── README.md
-└── requirements.txt
+---
+
+## Author
+Maira Asim
